@@ -1,89 +1,119 @@
-# LOKY 🇪🇬
+LOKY 🇪🇬
 
-### All Egyptian Local Brands. One Place.
+Project Name:
 
-LOKY is a mobile marketplace concept that brings Egyptian local brands together in one platform, making it easier for shoppers to discover products, compare prices, and shop from multiple brands in one place.
+LOKY – All Egyptian Local Brands. One Place.
 
-## 📸 Project Preview
+📌 Project Overview:
 
-![LOKY Marketplace Preview](screenshots/loky-preview.png)
+LOKY is a mobile marketplace concept designed to bring Egyptian local brands together in one platform. It allows users to discover products, compare prices, explore different brands, and shop through a unified shopping experience.
 
-## 🎯 About the Project
+The project aims to simplify online shopping while supporting independent Egyptian businesses and making local products more accessible to customers.
 
-Shopping from Egyptian local brands often requires browsing multiple Instagram pages, websites, and separate online stores. This can make product discovery, price comparison, and checkout more complicated.
+👥 Team Members:
 
-LOKY aims to solve this problem by creating a unified marketplace where customers can explore different local brands and purchase products through a single shopping experience.
+Mohamed Abu ouf
+Fatma El nemr
+Elria Wael
 
-## ✨ Features
+🎓 Instructor:
 
-* 🛍️ **Multi-Brand Catalog** — Browse products from different Egyptian brands.
-* 🔎 **Search & Filters** — Find products by category, brand, or price.
-* ⚖️ **Product Comparison** — Compare products and prices before purchasing.
-* 🛒 **Unified Shopping Cart** — Add products from multiple brands to one cart.
-* 🔒 **Secure Checkout Concept** — A convenient and straightforward checkout experience.
-* 📦 **Order Tracking** — Track orders from confirmation to delivery.
-* ❤️ **Favorites** — Save favorite brands and products.
-* ✨ **Personalized Recommendations** — Discover products based on shopping preferences.
+Sama yasser 
+⚒️ Technologies Used:
 
-## 🧴 Product Categories
+Figma: UI/UX Design and Prototyping.
 
-* Skincare & Beauty
-* Hair Care
-* Makeup
-* Fashion & Clothing
-* Shoes & Bags
-* Jewelry & Accessories
-* Home & Lifestyle
-* Handmade Products
-* Gifts
-* Other Local Products
+UX Research: Understanding user needs and shopping behaviors.
 
-## 💰 Business Model
+Wireframing: Structuring application screens and user journeys.
 
-LOKY explores four potential revenue streams:
+UI Design: Creating a modern and consistent visual experience.
 
-1. **Commission per Order** — A percentage of each completed order.
-2. **Seller Subscriptions** — Premium tools and plans for local brands.
-3. **Premium Membership** — Exclusive discounts and customer benefits.
-4. **Delivery Fees** — Delivery charges applied to orders.
+Prototyping: Demonstrating application navigation and interactions.
 
-## 🎨 Design System
+🎯 Project Objectives:
 
-The visual direction focuses on a clean, modern, and welcoming shopping experience.
+Bring Egyptian local brands together in one marketplace.
 
-* **Style:** Minimal and elegant.
-* **Colors:** Warm neutrals with soft pastel accents.
-* **Components:** Rounded cards, subtle shadows, and simple icons.
-* **Typography:** Elegant serif headings paired with readable sans-serif body text.
+Make local products easier to discover.
 
-## 🎯 Project Goals
+Simplify shopping across multiple brands.
 
-* Make Egyptian local brands easier to discover.
-* Simplify shopping across multiple brands.
-* Help users compare products and prices.
-* Support independent Egyptian businesses.
-* Create a consistent and convenient online shopping experience.
+Allow users to compare products and prices.
 
-## 🚀 Vision
+Provide a unified shopping cart experience.
 
-To become a go-to destination for discovering and shopping from Egyptian local brands, connecting independent businesses with customers through one accessible marketplace.
+Support independent Egyptian businesses.
 
-## 🛠️ Project Information
+Improve the overall online shopping experience.
 
-* **Project Name:** LOKY
-* **Project Type:** E-commerce Marketplace Concept
-* **Platform:** Mobile App Concept
-* **Focus:** UI/UX Design & Product Concept
-* **Target Market:** Egyptian shoppers and local brands
+📦 Project Scope:
 
-## 📌 Current Status
+The project focuses on designing a mobile marketplace concept with the following features:
 
-LOKY is currently presented as a marketplace concept. The features and business model describe the proposed product vision and do not imply that a fully functional application is already available.
+Multi-Brand Catalog: Browse products from different Egyptian brands.
 
-## 💡 Tagline
+Search & Filters: Find products by category, brand, or price.
 
-**LOKY — Discover Local. Shop Smarter. Support Egyptian Brands.**
+Product Comparison: Compare products and prices.
 
----
+Shopping Cart: Add products from multiple brands to one cart.
 
-*Designed to bring Egypt's local brands closer to everyone.*
+Checkout: A simple and convenient checkout experience.
+
+Order Tracking: Follow orders from confirmation to delivery.
+
+Favorites: Save preferred products and brands.
+
+Personalized Recommendations: Discover products based on shopping preferences.
+
+Product Categories:
+
+Skincare & Beauty
+
+Hair Care & Makeup
+
+Fashion & Clothing
+
+Shoes & Bags
+
+Jewelry & Accessories
+
+Home & Lifestyle
+
+Handmade Products
+
+Gifts & Other Local Products
+
+📅 Project Plan (5 Weeks):
+
+Week
+
+Tasks
+
+Week 1
+
+Project Research, Problem Definition, and User Analysis
+
+Week 2
+
+User Personas, User Flow, and Information Architecture
+
+Week 3
+
+Wireframing and Low-Fidelity Designs
+
+Week 4
+
+UI Design, Design System, and High-Fidelity Screens
+
+Week 5
+
+Interactive Prototyping, Testing, and Final Documentation
+
+🔗 Project Link:
+
+
+LOKY — Discover Local. Shop Smarter. Support Egyptian Brands.
+
+Designed to bring Egypt's local brands closer to everyone.
